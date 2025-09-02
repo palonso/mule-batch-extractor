@@ -61,50 +61,46 @@ For more information on this module, please check out the publication:
 
 
 REQUIRED_PACKAGES = [
-    'numpy',
-    'librosa==0.9.2',
-    'click==8.1.7',
-    'scooch>=1.0.4',
-    'tensorflow==2.13.1'
+    "numpy",
+    "librosa==0.9.2",
+    "click==8.1.7",
+    "scooch>=1.0.4",
+    "tensorflow==2.14.0",
 ]
 
 
 setuptools.setup(
-    name='sxmp-mule',
-    version='1.1.2',
-    description='',
+    name="sxmp-mule",
+    version="1.1.2",
+    description="",
     long_description=long_description,
     long_description_content_type="text/markdown",
     url="https://github.com/PandoraMedia/music-audio-representations",
     author="Matt C. McCallum",
     author_email="mmccallum@pandora.com",
     classifiers=[
-        'Development Status :: 3 - Alpha',
-        'Intended Audience :: Education',
-        'Intended Audience :: Science/Research',
-        'License :: OSI Approved :: GNU General Public License v3 (GPLv3)',
-        'Programming Language :: Python :: 3.9',
-        'Programming Language :: Python :: 3.10',
-        'Topic :: Scientific/Engineering',
-        'Topic :: Scientific/Engineering :: Mathematics',
-        'Topic :: Scientific/Engineering :: Artificial Intelligence',
-        'Topic :: Multimedia :: Sound/Audio :: Analysis',
+        "Development Status :: 3 - Alpha",
+        "Intended Audience :: Education",
+        "Intended Audience :: Science/Research",
+        "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+        "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.10",
+        "Topic :: Scientific/Engineering",
+        "Topic :: Scientific/Engineering :: Mathematics",
+        "Topic :: Scientific/Engineering :: Artificial Intelligence",
+        "Topic :: Multimedia :: Sound/Audio :: Analysis",
     ],
     project_urls={
-        'Documentation': 'https://github.com/PandoraMedia/music-audio-representations',
-        'Bug Reports': 'https://github.com/PandoraMedia/music-audio-representations/issues',
-        'Source': 'https://github.com/PandoraMedia/music-audio-representations',
+        "Documentation": "https://github.com/PandoraMedia/music-audio-representations",
+        "Bug Reports": "https://github.com/PandoraMedia/music-audio-representations/issues",
+        "Source": "https://github.com/PandoraMedia/music-audio-representations",
     },
-    license='GNU GPL 3.0',
-    keywords='mule audio music embeddings machine learning',
-
+    license="GNU GPL 3.0",
+    keywords="mule audio music embeddings machine learning",
     install_requires=REQUIRED_PACKAGES,
-    python_requires='>=3.9',
+    python_requires=">=3.9",
     packages=setuptools.find_packages(),
     include_package_data=True,
-
     # CLI
-    entry_points = {
-        'console_scripts': ['mule=mule.cli:main']
-    }
+    entry_points={"console_scripts": ["mule=mule.cli:main"]},
 )
